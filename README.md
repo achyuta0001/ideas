@@ -6,6 +6,7 @@ This workspace is a place to collect thoughts, notes, and concepts in Markdown.
 
 | Idea | Status | What it is |
 |------|--------|------------|
+| [Fitbit Bridge](ideas/fitbit-bridge.md) | building | Fitbit data read by Claude through a self-hosted, read-only MCP connector on Cloudflare's free plan, so Claude (not Google's coach) plans the day each morning from sleep, recovery and the calendar. |
 | [Hive Mind](ideas/hive-mind.md) | built: [hive](https://github.com/achyuta0001/hive) | Knowledge compiler: git, Notion and Confluence docs compiled into a linted markdown wiki that agents query instead of raw sources. Near-$0 local stack. |
 | [Intel](ideas/intel.md) | built: [tripwyre](https://github.com/achyuta0001/tripwyre) | Project intelligence CLI: dependencies, config drift and logs in one prioritized report. Offline by default, optional LLM synthesis. |
 | [Pocket Agent](ideas/pocket-agent.md) | designed | CLI agent that lives on the SanDisk SSD with its own models, memory and vault. Works offline, escalates to Claude online, uses the Windows box as an optional remote node. |
